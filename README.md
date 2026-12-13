@@ -49,7 +49,7 @@ Maven：
 
 <dependency>
   <groupId>com.github.sjzjia</groupId>
-  <artifactId>aigc-detect-api-java</artifactId>
+  <artifactId>zhuque-detect-api-java</artifactId>
   <version>v0.1.0</version>
 </dependency>
 ```
@@ -186,8 +186,8 @@ AigcDetectClient client = AigcDetectClient.builder("sk-zq-xxxx")
 ## 本地开发
 
 ```bash
-git clone https://github.com/sjzjia/aigc-detect-api-java.git
-cd aigc-detect-api-java
+git clone https://github.com/sjzjia/zhuque-detect-api-java.git
+cd zhuque-detect-api-java
 mvn test        # 单元测试，用 JDK 自带 HttpServer 起本地假服务，不访问真实接口
 ```
 

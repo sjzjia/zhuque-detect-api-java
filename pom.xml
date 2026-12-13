@@ -29,8 +29,8 @@
   </developers>
 
   <scm>
-    <url>https://github.com/sjzjia/aigc-detect-api-java</url>
-    <connection>scm:git:git://github.com/sjzjia/aigc-detect-api-java.git</connection>
+    <url>https://github.com/sjzjia/zhuque-detect-api-java</url>
+    <connection>scm:git:git://github.com/sjzjia/zhuque-detect-api-java.git</connection>
   </scm>
 
   <properties>
