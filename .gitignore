@@ -1,0 +1,19 @@
+target/
+out/
+*.class
+*.jar
+*.log
+
+# Maven / Gradle 产物
+.gradle/
+build/
+dependency-reduced-pom.xml
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+.DS_Store
